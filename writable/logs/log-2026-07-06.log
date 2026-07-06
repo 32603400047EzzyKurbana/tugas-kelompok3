@@ -1,0 +1,423 @@
+ERROR - 2026-07-06 07:38:40 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xam\htdocs\praktikum\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xam\htdocs\praktikum\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'praktikum', 3306, '', 0)
+#1 C:\xam\htdocs\praktikum\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xam\htdocs\praktikum\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xam\htdocs\praktikum\system\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xam\htdocs\praktikum\system\Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xam\htdocs\praktikum\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xam\htdocs\praktikum\app\Controllers\Crud.php(18): CodeIgniter\BaseModel->findAll()
+#7 C:\xam\htdocs\praktikum\system\CodeIgniter.php(974): App\Controllers\Crud->index()
+#8 C:\xam\htdocs\praktikum\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+#9 C:\xam\htdocs\praktikum\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xam\htdocs\praktikum\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 C:\xam\htdocs\praktikum\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xam\htdocs\praktikum\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\xam\htdocs\praktikum\system\rewrite.php(44): require_once('C:\\xam\\htdocs\\p...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xam\htdocs\praktikum\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xam\htdocs\praktikum\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xam\htdocs\praktikum\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xam\htdocs\praktikum\system\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\xam\htdocs\praktikum\system\Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xam\htdocs\praktikum\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xam\htdocs\praktikum\app\Controllers\Crud.php(18): CodeIgniter\BaseModel->findAll()
+#6 C:\xam\htdocs\praktikum\system\CodeIgniter.php(974): App\Controllers\Crud->index()
+#7 C:\xam\htdocs\praktikum\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+#8 C:\xam\htdocs\praktikum\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xam\htdocs\praktikum\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xam\htdocs\praktikum\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xam\htdocs\praktikum\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xam\htdocs\praktikum\system\rewrite.php(44): require_once('C:\\xam\\htdocs\\p...')
+#13 {main}
+CRITICAL - 2026-07-06 07:38:40 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: crud]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `tb_mahasiswa`
+ORDER BY `nim` ASC', [], false)
+ 3 SYSTEMPATH\Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\Crud.php(18): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Crud->index()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xam\\htdocs\\praktikum\\public\\index.php')
+ERROR - 2026-07-06 07:38:45 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xam\htdocs\praktikum\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xam\htdocs\praktikum\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'praktikum', 3306, '', 0)
+#1 C:\xam\htdocs\praktikum\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xam\htdocs\praktikum\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xam\htdocs\praktikum\system\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xam\htdocs\praktikum\system\Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xam\htdocs\praktikum\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xam\htdocs\praktikum\app\Controllers\Crud.php(18): CodeIgniter\BaseModel->findAll()
+#7 C:\xam\htdocs\praktikum\system\CodeIgniter.php(974): App\Controllers\Crud->index()
+#8 C:\xam\htdocs\praktikum\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+#9 C:\xam\htdocs\praktikum\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xam\htdocs\praktikum\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 C:\xam\htdocs\praktikum\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xam\htdocs\praktikum\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\xam\htdocs\praktikum\system\rewrite.php(44): require_once('C:\\xam\\htdocs\\p...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xam\htdocs\praktikum\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xam\htdocs\praktikum\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xam\htdocs\praktikum\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xam\htdocs\praktikum\system\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\xam\htdocs\praktikum\system\Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xam\htdocs\praktikum\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xam\htdocs\praktikum\app\Controllers\Crud.php(18): CodeIgniter\BaseModel->findAll()
+#6 C:\xam\htdocs\praktikum\system\CodeIgniter.php(974): App\Controllers\Crud->index()
+#7 C:\xam\htdocs\praktikum\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+#8 C:\xam\htdocs\praktikum\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xam\htdocs\praktikum\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xam\htdocs\praktikum\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xam\htdocs\praktikum\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xam\htdocs\praktikum\system\rewrite.php(44): require_once('C:\\xam\\htdocs\\p...')
+#13 {main}
+CRITICAL - 2026-07-06 07:38:45 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: crud]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `tb_mahasiswa`
+ORDER BY `nim` ASC', [], false)
+ 3 SYSTEMPATH\Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\Crud.php(18): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Crud->index()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xam\\htdocs\\praktikum\\public\\index.php')
+ERROR - 2026-07-06 07:45:17 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xam\htdocs\praktikum\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xam\htdocs\praktikum\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'praktikum', 3306, '', 0)
+#1 C:\xam\htdocs\praktikum\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xam\htdocs\praktikum\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xam\htdocs\praktikum\system\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xam\htdocs\praktikum\system\Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xam\htdocs\praktikum\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xam\htdocs\praktikum\app\Controllers\Crud.php(18): CodeIgniter\BaseModel->findAll()
+#7 C:\xam\htdocs\praktikum\system\CodeIgniter.php(974): App\Controllers\Crud->index()
+#8 C:\xam\htdocs\praktikum\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+#9 C:\xam\htdocs\praktikum\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xam\htdocs\praktikum\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 C:\xam\htdocs\praktikum\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xam\htdocs\praktikum\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\xam\htdocs\praktikum\system\rewrite.php(44): require_once('C:\\xam\\htdocs\\p...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xam\htdocs\praktikum\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xam\htdocs\praktikum\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xam\htdocs\praktikum\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xam\htdocs\praktikum\system\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\xam\htdocs\praktikum\system\Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xam\htdocs\praktikum\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xam\htdocs\praktikum\app\Controllers\Crud.php(18): CodeIgniter\BaseModel->findAll()
+#6 C:\xam\htdocs\praktikum\system\CodeIgniter.php(974): App\Controllers\Crud->index()
+#7 C:\xam\htdocs\praktikum\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+#8 C:\xam\htdocs\praktikum\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xam\htdocs\praktikum\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xam\htdocs\praktikum\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xam\htdocs\praktikum\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xam\htdocs\praktikum\system\rewrite.php(44): require_once('C:\\xam\\htdocs\\p...')
+#13 {main}
+CRITICAL - 2026-07-06 07:45:17 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `tb_mahasiswa`
+ORDER BY `nim` ASC', [], false)
+ 3 SYSTEMPATH\Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\Crud.php(18): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Crud->index()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xam\\htdocs\\praktikum\\public\\index.php')
+ERROR - 2026-07-06 07:45:25 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xam\htdocs\praktikum\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xam\htdocs\praktikum\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'praktikum', 3306, '', 0)
+#1 C:\xam\htdocs\praktikum\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xam\htdocs\praktikum\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xam\htdocs\praktikum\system\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xam\htdocs\praktikum\system\Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xam\htdocs\praktikum\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xam\htdocs\praktikum\app\Controllers\Crud.php(18): CodeIgniter\BaseModel->findAll()
+#7 C:\xam\htdocs\praktikum\system\CodeIgniter.php(974): App\Controllers\Crud->index()
+#8 C:\xam\htdocs\praktikum\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+#9 C:\xam\htdocs\praktikum\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xam\htdocs\praktikum\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 C:\xam\htdocs\praktikum\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xam\htdocs\praktikum\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\xam\htdocs\praktikum\system\rewrite.php(44): require_once('C:\\xam\\htdocs\\p...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xam\htdocs\praktikum\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xam\htdocs\praktikum\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xam\htdocs\praktikum\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xam\htdocs\praktikum\system\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\xam\htdocs\praktikum\system\Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xam\htdocs\praktikum\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xam\htdocs\praktikum\app\Controllers\Crud.php(18): CodeIgniter\BaseModel->findAll()
+#6 C:\xam\htdocs\praktikum\system\CodeIgniter.php(974): App\Controllers\Crud->index()
+#7 C:\xam\htdocs\praktikum\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+#8 C:\xam\htdocs\praktikum\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xam\htdocs\praktikum\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xam\htdocs\praktikum\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xam\htdocs\praktikum\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xam\htdocs\praktikum\system\rewrite.php(44): require_once('C:\\xam\\htdocs\\p...')
+#13 {main}
+CRITICAL - 2026-07-06 07:45:25 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `tb_mahasiswa`
+ORDER BY `nim` ASC', [], false)
+ 3 SYSTEMPATH\Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\Crud.php(18): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Crud->index()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xam\\htdocs\\praktikum\\public\\index.php')
+ERROR - 2026-07-06 07:45:29 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xam\htdocs\praktikum\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xam\htdocs\praktikum\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'praktikum', 3306, '', 0)
+#1 C:\xam\htdocs\praktikum\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xam\htdocs\praktikum\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xam\htdocs\praktikum\system\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xam\htdocs\praktikum\system\Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xam\htdocs\praktikum\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xam\htdocs\praktikum\app\Controllers\Crud.php(18): CodeIgniter\BaseModel->findAll()
+#7 C:\xam\htdocs\praktikum\system\CodeIgniter.php(974): App\Controllers\Crud->index()
+#8 C:\xam\htdocs\praktikum\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+#9 C:\xam\htdocs\praktikum\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xam\htdocs\praktikum\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 C:\xam\htdocs\praktikum\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xam\htdocs\praktikum\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\xam\htdocs\praktikum\system\rewrite.php(44): require_once('C:\\xam\\htdocs\\p...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xam\htdocs\praktikum\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xam\htdocs\praktikum\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xam\htdocs\praktikum\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xam\htdocs\praktikum\system\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\xam\htdocs\praktikum\system\Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xam\htdocs\praktikum\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xam\htdocs\praktikum\app\Controllers\Crud.php(18): CodeIgniter\BaseModel->findAll()
+#6 C:\xam\htdocs\praktikum\system\CodeIgniter.php(974): App\Controllers\Crud->index()
+#7 C:\xam\htdocs\praktikum\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+#8 C:\xam\htdocs\praktikum\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xam\htdocs\praktikum\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xam\htdocs\praktikum\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xam\htdocs\praktikum\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xam\htdocs\praktikum\system\rewrite.php(44): require_once('C:\\xam\\htdocs\\p...')
+#13 {main}
+CRITICAL - 2026-07-06 07:45:30 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `tb_mahasiswa`
+ORDER BY `nim` ASC', [], false)
+ 3 SYSTEMPATH\Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\Crud.php(18): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Crud->index()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xam\\htdocs\\praktikum\\public\\index.php')
+ERROR - 2026-07-06 07:45:34 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xam\htdocs\praktikum\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xam\htdocs\praktikum\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'praktikum', 3306, '', 0)
+#1 C:\xam\htdocs\praktikum\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xam\htdocs\praktikum\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xam\htdocs\praktikum\system\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xam\htdocs\praktikum\system\Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xam\htdocs\praktikum\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xam\htdocs\praktikum\app\Controllers\Crud.php(18): CodeIgniter\BaseModel->findAll()
+#7 C:\xam\htdocs\praktikum\system\CodeIgniter.php(974): App\Controllers\Crud->index()
+#8 C:\xam\htdocs\praktikum\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+#9 C:\xam\htdocs\praktikum\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xam\htdocs\praktikum\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 C:\xam\htdocs\praktikum\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xam\htdocs\praktikum\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\xam\htdocs\praktikum\system\rewrite.php(44): require_once('C:\\xam\\htdocs\\p...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xam\htdocs\praktikum\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xam\htdocs\praktikum\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xam\htdocs\praktikum\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xam\htdocs\praktikum\system\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\xam\htdocs\praktikum\system\Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xam\htdocs\praktikum\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xam\htdocs\praktikum\app\Controllers\Crud.php(18): CodeIgniter\BaseModel->findAll()
+#6 C:\xam\htdocs\praktikum\system\CodeIgniter.php(974): App\Controllers\Crud->index()
+#7 C:\xam\htdocs\praktikum\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+#8 C:\xam\htdocs\praktikum\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xam\htdocs\praktikum\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xam\htdocs\praktikum\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xam\htdocs\praktikum\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xam\htdocs\praktikum\system\rewrite.php(44): require_once('C:\\xam\\htdocs\\p...')
+#13 {main}
+CRITICAL - 2026-07-06 07:45:34 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `tb_mahasiswa`
+ORDER BY `nim` ASC', [], false)
+ 3 SYSTEMPATH\Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\Crud.php(18): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Crud->index()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xam\\htdocs\\praktikum\\public\\index.php')
+ERROR - 2026-07-06 07:45:39 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xam\htdocs\praktikum\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xam\htdocs\praktikum\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'praktikum', 3306, '', 0)
+#1 C:\xam\htdocs\praktikum\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xam\htdocs\praktikum\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xam\htdocs\praktikum\system\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xam\htdocs\praktikum\system\Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xam\htdocs\praktikum\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xam\htdocs\praktikum\app\Controllers\Crud.php(18): CodeIgniter\BaseModel->findAll()
+#7 C:\xam\htdocs\praktikum\system\CodeIgniter.php(974): App\Controllers\Crud->index()
+#8 C:\xam\htdocs\praktikum\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+#9 C:\xam\htdocs\praktikum\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xam\htdocs\praktikum\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 C:\xam\htdocs\praktikum\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xam\htdocs\praktikum\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\xam\htdocs\praktikum\system\rewrite.php(44): require_once('C:\\xam\\htdocs\\p...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xam\htdocs\praktikum\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xam\htdocs\praktikum\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xam\htdocs\praktikum\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xam\htdocs\praktikum\system\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\xam\htdocs\praktikum\system\Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xam\htdocs\praktikum\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xam\htdocs\praktikum\app\Controllers\Crud.php(18): CodeIgniter\BaseModel->findAll()
+#6 C:\xam\htdocs\praktikum\system\CodeIgniter.php(974): App\Controllers\Crud->index()
+#7 C:\xam\htdocs\praktikum\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+#8 C:\xam\htdocs\praktikum\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xam\htdocs\praktikum\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xam\htdocs\praktikum\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xam\htdocs\praktikum\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xam\htdocs\praktikum\system\rewrite.php(44): require_once('C:\\xam\\htdocs\\p...')
+#13 {main}
+CRITICAL - 2026-07-06 07:45:39 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `tb_mahasiswa`
+ORDER BY `nim` ASC', [], false)
+ 3 SYSTEMPATH\Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\Crud.php(18): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Crud->index()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xam\\htdocs\\praktikum\\public\\index.php')
+DEBUG - 2026-07-06 08:19:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-07-06 08:19:24 --> TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given
+[Method: GET, Route: /]
+in APPPATH\Views\bab6\index.php on line 42.
+ 1 SYSTEMPATH\View\View.php(240): include()
+ 2 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1254): CodeIgniter\View\View->render('bab6/index', [], true)
+ 4 APPPATH\Controllers\Bab6.php(9): view('bab6/index')
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Bab6->index()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Bab6))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xam\\htdocs\\praktikum\\public\\index.php')
+CRITICAL - 2026-07-06 08:19:24 --> [Caused by] ErrorException: Undefined variable $catatan
+in APPPATH\Views\bab6\index.php on line 42.
+ 1 APPPATH\Views\bab6\index.php(42): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $catatan', 'C:\\xam\\htdocs\\praktikum\\app\\Views\\bab6\\index.php', 42)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xam\\htdocs\\praktikum\\app\\Views\\bab6\\index.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1254): CodeIgniter\View\View->render('bab6/index', [], true)
+ 5 APPPATH\Controllers\Bab6.php(9): view('bab6/index')
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Bab6->index()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Bab6))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xam\\htdocs\\praktikum\\public\\index.php')
+DEBUG - 2026-07-06 08:22:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-06 08:23:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-07-06 08:23:14 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "bab6/edit.php"
+[Method: GET, Route: bab6/edit/1]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('bab6/edit.php')
+ 2 SYSTEMPATH\Common.php(1254): CodeIgniter\View\View->render('bab6/edit', [], true)
+ 3 APPPATH\Controllers\Bab6.php(101): view('bab6/edit', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Bab6->edit('1')
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Bab6))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xam\\htdocs\\praktikum\\public\\index.php')
+DEBUG - 2026-07-06 08:25:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-06 08:25:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-06 08:26:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-06 08:29:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-06 08:30:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-06 08:30:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-06 08:35:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-06 08:35:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-06 08:35:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-06 08:36:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-06 08:36:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-06 08:41:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-06 08:46:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-06 08:46:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-06 08:46:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
