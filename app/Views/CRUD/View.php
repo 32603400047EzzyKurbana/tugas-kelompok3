@@ -8,10 +8,10 @@
             <img src="<?= base_url('assets/image/ezzy.jpg') ?>" alt="Foto Profil Ezzy" class="profile-img">
 
             <div>
-                <p class="label">Bab 5 - CRUD Sederhana</p>
+                <p class="label">Bab VI - CRUD Sederhana CI4</p>
                 <h1>Data Mahasiswa</h1>
-                <h2>Ezzy Kurbana</h2>
-                <p>NIM: 32603400047</p>
+                <h2>Tim 3</h2>
+                <p>Ezzy Kurbana, Zachari Yazid, Raafi Prawira Setiamudo, M. Aldriyan Saputra Andriansya, dan Eky Syaifuddin Ibnu Pratama.</p>
                 <p>Halaman ini menampilkan data mahasiswa dari database.</p>
             </div>
         </div>
